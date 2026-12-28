@@ -74,7 +74,7 @@ Agora, crie outro tipo de superfície compartilhada. Salvar o canvas de triagem 
 1. Na mesma sessão, digite `/create-canvas` e descreva o canvas que deseja criar:
 
    ```plaintext
-   Create a Kanban triage canvas for this repo's open issues and save it under .github/extensions/. Highlight the three issues you'd prioritize and explain why, with the rest below. Include summaries and links.
+   Crie um Canvas Kanban de triagem para as issues abertas deste repositório e salve-o em `.github/extensions/`. Destaque as três issues que você priorizaria e explique por quê, deixando as demais abaixo. Inclua resumos e links.
 
    Give each card an "Add to current context" action that adds the issue details without starting work or changing the issue. Make it keyboard-accessible and open it so I can try it.
    ```

@@ -32,7 +32,7 @@ Antes de abrir o PR do recurso, você pedirá ao Copilot que crie um perfil de Q
 2. Envie o prompt a seguir ao Copilot para criar o novo agente personalizado:
 
     ```plaintext
-    Create a custom agent named QA in .github/agents/qa.agent.md. It should check features against their issues and agreed requirements, follow the repository instructions, run the quality-checks skill, use Playwright MCP to verify behavior, and add tests when coverage is missing.
+    Crie um agente personalizado chamado QA em `.github/agents/qa.agent.md`. Ele deve verificar recursos com base nas issues e nos requisitos acordados, seguir as instruções do repositório, executar a skill `quality-checks`, usar o Playwright MCP para verificar o comportamento e adicionar testes quando houver lacunas na cobertura.
 
     Have it report each requirement as pass, fail, or blocked with supporting evidence. It must ask before changing implementation code, and it must not commit changes or open pull requests. Use the current model and available tools. Just create the profile for now so I can review it.
     ```
@@ -56,7 +56,7 @@ Com o perfil revisado, selecione QA na sessão atual para que ele possa usar a i
 3. Envie o prompt a seguir para pedir que o QA revise o recurso:
 
     ```plaintext
-    Review the filtering feature against the issue and the decisions in our plan. Is it ready for a PR?
+    Revise o recurso de filtragem com base na issue e nas decisões do nosso plano. Ele está pronto para um PR?
     ```
 
 4. Confirme que o QA usa a issue e as decisões de planejamento corretas. Forneça a URL da issue ou qualquer contexto ausente se ele solicitar.

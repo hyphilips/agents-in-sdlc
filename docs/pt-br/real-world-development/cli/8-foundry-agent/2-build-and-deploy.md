@@ -79,7 +79,7 @@ Agora, você pedirá à skill do Microsoft Foundry para gerar a estrutura do age
 4. Peça ao Copilot para executar os testes específicos e inspecionar a configuração gerada antes de iniciar o serviço:
 
     ```text
-    Run the focused Backer Concierge tests. Then verify that the selected model deployment, Responses API protocol, service path, startup command, catalog preparation step, and azure.ai.agent host configuration are consistent. Fix only problems in this hosted-agent project and rerun the failed checks.
+    Execute os testes específicos do Backer Concierge. Em seguida, verifique se a implantação do modelo selecionado, o protocolo da API Responses, o caminho do serviço, o comando de inicialização, a etapa de preparação do catálogo e a configuração do host `azure.ai.agent` estão consistentes. Corrija somente problemas deste projeto de agente hospedado e execute novamente as verificações que falharam.
     ```
 
     Não continue até que os testes específicos sejam aprovados.

@@ -20,7 +20,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt:
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+Revise o quiz sobre exploração espacial e sugira três ideias de funcionalidades bem definidas que possam ser concluídas em uma sessão curta. Crie uma issue separada no GitHub para cada ideia, com um título claro, uma descrição voltada para o usuário e critérios de aceitação. Ainda não implemente as ideias.
 ```
 
 Abra **Issues**, revise as três issues e escolha uma que tenha valor claro e um escopo viável.
@@ -38,7 +38,7 @@ Abra **Issues**, revise as três issues e escolha uma que tenha valor claro e um
 5. Envie o seguinte prompt:
 
    ```plaintext
-   Implement this issue completely. Keep the single-file, dependency-free design, test the behavior in the integrated browser, and summarize the changes when finished.
+   Implemente esta issue por completo. Preserve o design em um único arquivo e sem dependências, teste o comportamento no navegador integrado e resuma as alterações ao terminar.
    ```
 
 A nova worktree mantém esse recurso isolado da branch padrão até que você esteja pronto para revisá-lo e mesclá-lo.

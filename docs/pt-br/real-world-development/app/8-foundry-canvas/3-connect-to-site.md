@@ -70,7 +70,7 @@ Com o proxy em execução, o widget apresenta a conversa no site sem expor detal
 10. Peça ao Copilot que execute os testes de ponta a ponta:
 
     ```plaintext
-    Run the end-to-end tests for the Backer Concierge widget in the Tailspin Toys site. Verify its core chat flow, conversation continuity, accessibility, error handling, grounding boundaries, and secure use of the local proxy. Report the results and include evidence for any failures.
+    Execute os testes ponta a ponta do widget Backer Concierge no site Tailspin Toys. Verifique o fluxo principal do chat, a continuidade da conversa, a acessibilidade, o tratamento de erros, os limites de fundamentação e o uso seguro do proxy local. Informe os resultados e inclua evidências de eventuais falhas.
     ```
 
 11. Revise o relatório e verifique o comportamento relatado no navegador, incluindo o uso do teclado e a conversa de duas interações das [verificações de aceitação do agente hospedado][agent-checks]. Confirme que as solicitações do navegador passam por `/api/concierge` com uma referência opaca, e não diretamente pelo Foundry, e que as respostas não expõem credenciais nem identificadores internos do Foundry. Verifique se as recomendações e as respostas sobre dados ausentes permanecem dentro dos limites do catálogo. Corrija os testes que falharam com o Copilot, reinicie o serviço local afetado se necessário e execute os testes novamente.
